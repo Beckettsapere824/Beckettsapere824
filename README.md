@@ -2,7 +2,7 @@
 
 Founder @ Noesyx Lab · Co-founder @ [Zenno-X](https://www.zenno-x.com/)
 
-Computer Science undergraduate, University of Hong Kong. Building local-first agent systems, open-source harnesses, and domain tools. Actively developing for the Grok for Builders program.
+Computer Science & Artificial Intelligence undergraduate, University of Hong Kong. Building local-first agent systems, open-source harnesses, and domain tools. Actively developing.
 
 ~1,800+ commits across public and private repositories.
 
