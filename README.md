@@ -2,9 +2,9 @@
 
 Founder @ Noesyx Lab · Co-founder @ [Zenno-X](https://www.zenno-x.com/)
 
-Computer Science & Artificial Intelligence undergraduate, University of Hong Kong. Building local-first agent systems, open-source harnesses, and domain tools. Actively developing for the Grok for Builders program.
+Computer Science & Artificial Intelligence undergraduate, University of Hong Kong. Building local-first agent systems, open-source harnesses, and domain tools. Actively developing for the Future of Humankind.
 
-~1,800+ commits across public and private repositories.
+~2,000+ commits across public and private repositories.
 
 [![Website](https://img.shields.io/badge/website-beckettsapere824.github.io-blue)](https://beckettsapere824.github.io/) [![Email](https://img.shields.io/badge/email-beckett114191%40gmail.com-lightgrey)](mailto:beckett114191@gmail.com) [![X](https://img.shields.io/badge/X-%40RickXofficial-black)](https://x.com/RickXofficial)
 
