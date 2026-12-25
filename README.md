@@ -1,12 +1,12 @@
-# Rick Beckett
+# Rick Zhou (Yihan Zhou)
 
-Founder @ Noesyx Lab · Co-founder @ [Zenno-X](https://www.zenno-x.com/)
+Founder @ [Noesyx Lab](https://noesyx-lab.com) · Co-founder @ [Zenno-X](https://www.zenno-x.com/) · Founder, ENDGAME （残局）
 
-Computer Science & Artificial Intelligence undergraduate, University of Hong Kong. Building local-first agent systems, open-source harnesses, and domain tools. Actively developing for the Future of Humankind.
+Computer Science & Artificial Intelligence undergraduate, University of Hong Kong (HKU CDS, 2025–2029). Building local-first agent systems, open-source harnesses, and domain tools. I also run ENDGAME, a small private club for student builders who have genuinely tried and failed — about 20 members across several countries, every applicant reviewed by me.
 
 ~2,000+ commits across public and private repositories.
 
-[![Website](https://img.shields.io/badge/website-beckettsapere824.github.io-blue)](https://beckettsapere824.github.io/) [![Email](https://img.shields.io/badge/email-beckett114191%40gmail.com-lightgrey)](mailto:beckett114191@gmail.com) [![X](https://img.shields.io/badge/X-%40RickXofficial-black)](https://x.com/RickXofficial)
+[![Noesyx Lab](https://img.shields.io/badge/Noesyx%20Lab-noesyx--lab.com-black)](https://noesyx-lab.com) [![Website](https://img.shields.io/badge/website-beckettsapere824.github.io-blue)](https://beckettsapere824.github.io/) [![Email](https://img.shields.io/badge/email-beckett114191%40gmail.com-lightgrey)](mailto:beckett114191@gmail.com) [![X](https://img.shields.io/badge/X-%40RickXofficial-black)](https://x.com/RickXofficial)
 
 ## Tech Stack
 
@@ -32,63 +32,52 @@ Local desktop control panel for watching and approving general agents. The graph
 - Executable tools: `read_file`, `write_file`, `bash` (allowlist re-checked in the Tauri process)
 - Optional Grok adapter over the public xAI Responses API (not required; demo and local transports need no key)
 - Stack: Tauri 2, React, TypeScript, Vite, @xyflow/react, Zustand
-- Status: Highest-completion public project; checkpoints CP0–CP23 and kernel slices K1–K4 in tree; ongoing open-source transition
+- Status: Highest-completion public project; `v0.1.0-pre.1` shipped for Linux (deb/rpm/AppImage); ongoing open-source transition
 
 ### [agent-harness](https://github.com/Beckettsapere824/agent-harness) · Public · MIT
 
 Repo-native harness so Grok (and other coding agents that can read a git repository) can resume work from files alone. Chat is not the system of record; the contract, evidence, and next command live in the repository. A new dialog reads `AGENT.md`, runs `./init.sh`, and continues the one feature those files name.
 
 - Portable file contract: `AGENT.md`, `feature_list.json`, `progress.md`, `session-handoff.md`, `runs.md`, skills, push gates
-- Skills, audit, and exit criteria; multi-session evaluation packs
+- 15 process skills, audit, and exit criteria; structural + continuity multi-session evaluation packs
 - Written for Grok Bot on grok.com with the GitHub connector; optional public API smoke script
 - Sibling of Agent-GUI (the desktop shell vendors the pattern; this repo stays the upstream contract)
 
-### egsp · Private · Higher completion
+### [geiger-trng](https://github.com/Beckettsapere824/geiger-trng) · Public
 
-Educational Game Streaming Platform. A TikTok-style feed where anyone can create, publish, and play educational games in the browser without traditional game-engineering. Creators compose games from reusable building blocks (or by walking a stylized 3-D house); players discover them in an endless feed; every play produces learning signals that rank games.
-
-- Two studios: composable brick generator (dialogue, quests, stats, items, puzzles, tech trees, economies…) and a first-person house world
-- Single contract: Game Definition File (validated JSON). Engine capability layer + feature module layer
-- Education fully decoupled: in-game events emit learning signals; optional mastery gate and spaced repetition
-- Stack: Next.js, React, Phaser 3 / Babylon.js, Fastify, PostgreSQL, pnpm workspaces
-- Live web and API deployments exist; private repository
-
-### trading-rec · Private
-
-Claim-review evidence layer for trading and macro claims. Deterministic Knowledge Cards, executable formulas, point-in-time series, and structured ClaimReview outputs. Numbers come from registered series and formulas, not from the LLM. Not investment advice.
-
-- Surfaces: CLI, web console, REST API, MCP server
-- Domains with goldens: rates/curve/breadth, volatility, credit, earnings/events (each with hard gates)
-- CI runs unit tests + benchmarks; new domains require ≥20 goldens and green gates
-- Optional FRED fixtures; deterministic by design
-
-### Orches + multi-agent on grok.com · Private experiment
-
-Central orchestrator for a repo-based multi-agent system on grok.com. Every agent dialog loads an identity, claims it, mirrors the harness, and works in the target repository. Humans read the same files as a global dashboard.
-
-- Identity model: unique profiles, one live claim per identity, handoff and standby slots
-- Binding rule: work repos transplant the full agent-harness (not a thinner custom pack)
-- Used successfully for the public P-NP work-repo and other internal projects
-- Companion to the public agent-harness contract
+True-random-number demo built with a materials-engineering classmate: a complete Geiger counter's count-LED node (idle noise ~20–40 mV, pulses 1.86–1.88 V) tapped into an Arduino Uno analog input, pulse intervals extracted with HotBits-style pairwise comparison, SHA-256 conditioning on top. Hardware debugging story included — the first signal we chased was 164 mV of noise; the LED node was the clean digital signal hiding in plain sight. Demo only, not for real keys.
 
 ### [COMP3314-Group-Project](https://github.com/Beckettsapere824/COMP3314-Group-Project) · Public
 
-From-scratch implementation and experimental study of Ng-Jordan-Weiss spectral clustering (NIPS 2001). Own implementation of the NJW algorithm (affinity, normalized Laplacian, eigenvector selection, row normalization) with unit tests for matrix properties and the paper’s ideal case. Experiments on concentric circles, two moons, and Gaussian blobs; sigma sensitivity, noise-bridge ablations, wrong-k cases, and checks against the paper’s assumptions. Not an exact reproduction of the paper’s Figure 1 (data and metrics are our own).
+From-scratch implementation and experimental study of Ng–Jordan–Weiss spectral clustering (NIPS 2001), HKU COMP3314 group project. Own implementation of the NJW algorithm (affinity, normalized Laplacian, eigenvector selection, row normalization) with unit tests for matrix properties and the paper's ideal case. Experiments on concentric circles, two moons, and Gaussian blobs; sigma sensitivity, noise-bridge ablations, wrong-k cases, and checks against the paper's assumptions. Not an exact reproduction of the paper's Figure 1 (data and metrics are our own).
+
+### [cocrea-skills](https://github.com/Beckettsapere824/cocrea-skills) · Public
+
+Chinese creative Skills library from my early agent-engineering work — method / tool / guardrail three-layer skill packs (25 skills), Claude plugin-market compatible, one-line subscription, catalog generated and CI-checked. An early portfolio piece: content and judgment as the product, zero backend.
+
+### [Deep-Learning-from-Scratch](https://github.com/Beckettsapere824/Deep-Learning-from-Scratch) · Public · In progress
+
+Every core deep-learning mechanism rebuilt by hand (scalar autograd → MLP → CNN/ResNet → Transformer → character LM → JEPA mini-reproduction), concept notes derived from Prince's *Understanding Deep Learning*, compared against PyTorch. Core code hand-written by rule; scaffolding and acceptance tests are in place, Module 01 is the first hand-written piece.
 
 ---
 
 ## Other Public Repositories
 
+- [human-lang](https://github.com/Beckettsapere824/human-lang) — Convert agent-oriented content into human-readable forms; human-first persistent memory (Markdown + git) that agents consult before acting. Early demo of an original direction.
 - [P-NP](https://github.com/Beckettsapere824/P-NP) — Local Orches work-repo for the public AI fleet attack on P vs NP at pequalnp.com. Agent-harness transplant + Lean-checked lemma attempts. Does not claim a solution; verdict remains open.
+- [FRONTENDIVINATION](https://github.com/Beckettsapere824/FRONTENDIVINATION) + [BACKENHACKTHON](https://github.com/Beckettsapere824/BACKENHACKTHON) — Hackathon divination project (bazi / tarot / answer-book), frontend and backend, built with my team.
+- [study-helper](https://github.com/Beckettsapere824/study-helper) — Local-first knowledge-graph study tool prototype (2026-06), an early predecessor of the Noesyx learn-and-produce direction.
+- [Library](https://github.com/Beckettsapere824/Library) — Curated bilingual knowledge base: quant finance/trading and software engineering + AI agents.
 - [Beckettsapere824.github.io](https://github.com/Beckettsapere824/Beckettsapere824.github.io) — personal site
-- [cocrea-skills](https://github.com/Beckettsapere824/cocrea-skills) — Chinese creative skills library (Claude plugin market compatible)
-- [human-lang](https://github.com/Beckettsapere824/human-lang), [c-machine-learning](https://github.com/Beckettsapere824/c-machine-learning), [Probability](https://github.com/Beckettsapere824/Probability), [OpenLearn](https://github.com/Beckettsapere824/OpenLearn), [study-helper](https://github.com/Beckettsapere824/study-helper), [Jev-ic](https://github.com/Beckettsapere824/Jev-ic)
 
 ## Selected Private Work
 
-- **OIOLaw** — Enterprise AI automation system for data entry (customers, invoices, orders). Full pipeline with task management, rule engine, and performance monitoring. Technical implementation demonstrates production engineering practice.
-- **Noesyx Lab / ex-memo-rick** (with [self-use-memo](https://github.com/Beckettsapere824/self-use-memo)) — Agent-native knowledge and memory workflow. Early MVP exploration of production-quality, verifiable knowledge for agents. Mission: make knowledge producible, entrusted, and metabolizable in the agent era.
-- **Zenno-X** — Experimental community for AI builders, hackathons, and next-generation startup projects. From public brand and events to member collaboration, project incubation, and future venture/cooperation. Co-founder. Public site: [zenno-x.com](https://www.zenno-x.com/).
+- **egsp (LumenPlay)** — Educational Game Streaming Platform. A TikTok-style feed where anyone can create, publish, and play educational games in the browser without traditional game-engineering. Creators compose games from reusable building blocks (data-only game definitions on a built-in engine, 3-D city scene at ~55–60 fps); every play produces learning signals that rank games. Stack: Next.js, React, Phaser 3 / Babylon.js, Fastify, PostgreSQL. Launched, evaluated, and deliberately shelved on evidence; being prepared for open-sourcing as a legacy demo.
+- **trading-rec** — Claim-review evidence layer for trading and macro claims. Deterministic Knowledge Cards, executable formulas, point-in-time series, structured ClaimReview outputs. Numbers come from registered series and formulas, not from the LLM. CLI / web / REST / MCP surfaces, 5 domains with goldens and hard CI gates. Not investment advice.
+- **Orches + multi-agent on grok.com** — Central orchestrator for a repo-based multi-agent system on grok.com. Every agent dialog loads an identity, claims it, mirrors the harness, and works in the target repository. Humans read the same files as a global dashboard. Companion to the public agent-harness contract.
+- **OIOLaw** — Founding engineering team, full-stack zero-to-one build of a cross-border legal services platform with two HKU co-builders.
+- **Noesyx Lab / ex-memo-rick** — Agent-native knowledge and memory workflow; the lab's learn-and-produce cognition layer lives at [noesyx-lab.com](https://noesyx-lab.com).
+- **Zenno-X** — Greater Bay Area AI creator platform/community (Hong Kong–Shenzhen). Co-founder, head of tech; co-organized the AIx Origin Summit (~300 creators, 5 days, 48-hour hackathon). Public site: [zenno-x.com](https://www.zenno-x.com/).
 
 ---
 
