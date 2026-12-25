@@ -1,3 +1,5 @@
+[English](README.md) · [中文](README.zh-CN.md)
+
 # Rick Zhou (Yihan Zhou)
 
 Founder @ [Noesyx Lab](https://noesyx-lab.com) · Co-founder @ [Zenno-X](https://www.zenno-x.com/) · Founder, ENDGAME （残局）
