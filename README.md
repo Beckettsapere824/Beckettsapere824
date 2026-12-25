@@ -49,6 +49,10 @@ Repo-native harness so Grok (and other coding agents that can read a git reposit
 
 True-random-number demo built with a materials-engineering classmate: a complete Geiger counter's count-LED node (idle noise ~20–40 mV, pulses 1.86–1.88 V) tapped into an Arduino Uno analog input, pulse intervals extracted with HotBits-style pairwise comparison, SHA-256 conditioning on top. Hardware debugging story included — the first signal we chased was 164 mV of noise; the LED node was the clean digital signal hiding in plain sight. Demo only, not for real keys.
 
+### LumenPlay (EGSP) · [Live demo](https://egsp-web.vercel.app) · Open-source extraction in progress
+
+Educational Game Streaming Platform, my first launched product (May–August 2026): a TikTok-style feed where anyone can create, publish, and play educational games in the browser. Games are data-only definitions (GDF, validated JSON) on a built-in engine — they cannot black-screen — composed in two studios (brick generator + walkable 3-D house, city scene at ~55–60 fps), with SDK/MCP write-in for agents and learning signals decoupled from gameplay. I wrote 50+ games in it and adapted a coding-in-games benchmark to test data reuse; the data path was technically feasible but commercially non-closing, so I shelved it on evidence. Being extracted from its private monorepo into a standalone open-source repo.
+
 ### [COMP3314-Group-Project](https://github.com/Beckettsapere824/COMP3314-Group-Project) · Public
 
 From-scratch implementation and experimental study of Ng–Jordan–Weiss spectral clustering (NIPS 2001), HKU COMP3314 group project. Own implementation of the NJW algorithm (affinity, normalized Laplacian, eigenvector selection, row normalization) with unit tests for matrix properties and the paper's ideal case. Experiments on concentric circles, two moons, and Gaussian blobs; sigma sensitivity, noise-bridge ablations, wrong-k cases, and checks against the paper's assumptions. Not an exact reproduction of the paper's Figure 1 (data and metrics are our own).
@@ -74,7 +78,6 @@ Every core deep-learning mechanism rebuilt by hand (scalar autograd → MLP → 
 
 ## Selected Private Work
 
-- **egsp (LumenPlay)** — Educational Game Streaming Platform. A TikTok-style feed where anyone can create, publish, and play educational games in the browser without traditional game-engineering. Creators compose games from reusable building blocks (data-only game definitions on a built-in engine, 3-D city scene at ~55–60 fps); every play produces learning signals that rank games. Stack: Next.js, React, Phaser 3 / Babylon.js, Fastify, PostgreSQL. Launched, evaluated, and deliberately shelved on evidence; being prepared for open-sourcing as a legacy demo.
 - **trading-rec** — Claim-review evidence layer for trading and macro claims. Deterministic Knowledge Cards, executable formulas, point-in-time series, structured ClaimReview outputs. Numbers come from registered series and formulas, not from the LLM. CLI / web / REST / MCP surfaces, 5 domains with goldens and hard CI gates. Not investment advice.
 - **Orches + multi-agent on grok.com** — Central orchestrator for a repo-based multi-agent system on grok.com. Every agent dialog loads an identity, claims it, mirrors the harness, and works in the target repository. Humans read the same files as a global dashboard. Companion to the public agent-harness contract.
 - **OIOLaw** — Founding engineering team, full-stack zero-to-one build of a cross-border legal services platform with two HKU co-builders.

@@ -63,6 +63,10 @@ LED 节点（空闲噪声约 20–40mV、脉冲 1.86–1.88V）接入 Arduino Un
 条件化。附完整调试复盘——我们追的第一个信号是 164mV 的噪声，
 LED 节点才是藏在明处的干净数字信号。仅为 demo，不当真密钥用。
 
+### LumenPlay（EGSP）· [在线 demo](https://egsp-web.vercel.app) · 开源提取进行中
+
+教育游戏流媒体平台，我第一个上线的产品（2026 年 5–8 月）：TikTok 式信息流，任何人都能在浏览器里创作、发布、游玩教育游戏。游戏是内置引擎上的纯数据定义（GDF，经校验的 JSON），不可能黑屏；两个 studio 创作（积木生成器 + 可走动的 3D 房子，城市场景约 55–60 fps），SDK/MCP 供 agent 写入，学习信号与玩法解耦。我在里面写了 50 多个游戏，并改造 coding-in-games benchmark 测试数据复用；数据这条路技术可行但商业不闭环，于是基于证据搁置。正在从私有 monorepo 提取为独立开源仓。
+
 ### [COMP3314-Group-Project](https://github.com/Beckettsapere824/COMP3314-Group-Project) · 公开
 
 Ng–Jordan–Weiss 谱聚类（NIPS 2001）的从零实现与实验研究，
@@ -99,7 +103,6 @@ catalog 自动生成并有 CI 校验。早期的作品集一件：把内容和�
 
 ## 部分私有工作
 
-- **egsp（LumenPlay）** — 教育游戏流媒体平台。TikTok 式信息流，任何人都能在浏览器里创作、发布、游玩教育游戏，不需要传统游戏工程。创作者用可复用积木拼游戏（内置引擎上的纯数据游戏定义，3D 城市场景约 55–60 fps）；每次游玩产生学习信号给游戏排名。栈：Next.js、React、Phaser 3 / Babylon.js、Fastify、PostgreSQL。上线过、评测过、基于证据主动搁置；正在准备作为 legacy demo 开源。
 - **trading-rec** — 交易与宏观论断的 claim-review 证据层。确定性 Knowledge Cards、可执行公式、时点序列、结构化 ClaimReview 输出。数字来自注册的序列和公式，不来自 LLM。CLI / web / REST / MCP 多个界面，5 个领域带 goldens 和硬 CI 门禁。非投资建议。
 - **Orches + grok.com 多 agent** — 基于仓库的多 agent 系统的中央编排器。每个 agent 对话加载一个身份、认领它、镜像 harness、在目标仓库里工作。人类读同一批文件作为全局仪表盘。公开 agent-harness 契约的配套。
 - **OIOLaw** — 创始工程团队成员，与两位港大同学从零全栈搭建跨境法律服务平台。
