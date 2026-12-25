@@ -49,9 +49,9 @@ Repo-native harness so Grok (and other coding agents that can read a git reposit
 
 True-random-number demo built with a materials-engineering classmate: a complete Geiger counter's count-LED node (idle noise ~20–40 mV, pulses 1.86–1.88 V) tapped into an Arduino Uno analog input, pulse intervals extracted with HotBits-style pairwise comparison, SHA-256 conditioning on top. Hardware debugging story included — the first signal we chased was 164 mV of noise; the LED node was the clean digital signal hiding in plain sight. Demo only, not for real keys.
 
-### LumenPlay (EGSP) · [Live demo](https://egsp-web.vercel.app) · Open-source extraction in progress
+### [Lumenplay](https://github.com/Beckettsapere824/Lumenplay) · [Live demo](https://egsp-web.vercel.app)
 
-Educational Game Streaming Platform, my first launched product (May–August 2026): a TikTok-style feed where anyone can create, publish, and play educational games in the browser. Games are data-only definitions (GDF, validated JSON) on a built-in engine — they cannot black-screen — composed in two studios (brick generator + walkable 3-D house, city scene at ~55–60 fps), with SDK/MCP write-in for agents and learning signals decoupled from gameplay. I wrote 50+ games in it and adapted a coding-in-games benchmark to test data reuse; the data path was technically feasible but commercially non-closing, so I shelved it on evidence. Being extracted from its private monorepo into a standalone open-source repo.
+Educational Game Streaming Platform, my first launched product (May–August 2026): a TikTok-style feed where anyone can create, publish, and play educational games in the browser. Games are data-only definitions (GDF, validated JSON) on a built-in engine — they cannot black-screen — composed in two studios (brick generator + walkable 3-D house, city scene at ~55–60 fps), with SDK/MCP write-in for agents and learning signals decoupled from gameplay. I wrote 50+ games in it and adapted a coding-in-games benchmark to test data reuse; the data path was technically feasible but commercially non-closing, so I shelved it on evidence. Open-sourced as a standalone repo (code extraction from the private monorepo in progress).
 
 ### [COMP3314-Group-Project](https://github.com/Beckettsapere824/COMP3314-Group-Project) · Public
 

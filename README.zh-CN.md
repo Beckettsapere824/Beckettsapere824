@@ -63,9 +63,9 @@ LED 节点（空闲噪声约 20–40mV、脉冲 1.86–1.88V）接入 Arduino Un
 条件化。附完整调试复盘——我们追的第一个信号是 164mV 的噪声，
 LED 节点才是藏在明处的干净数字信号。仅为 demo，不当真密钥用。
 
-### LumenPlay（EGSP）· [在线 demo](https://egsp-web.vercel.app) · 开源提取进行中
+### [Lumenplay](https://github.com/Beckettsapere824/Lumenplay) · [在线 demo](https://egsp-web.vercel.app)
 
-教育游戏流媒体平台，我第一个上线的产品（2026 年 5–8 月）：TikTok 式信息流，任何人都能在浏览器里创作、发布、游玩教育游戏。游戏是内置引擎上的纯数据定义（GDF，经校验的 JSON），不可能黑屏；两个 studio 创作（积木生成器 + 可走动的 3D 房子，城市场景约 55–60 fps），SDK/MCP 供 agent 写入，学习信号与玩法解耦。我在里面写了 50 多个游戏，并改造 coding-in-games benchmark 测试数据复用；数据这条路技术可行但商业不闭环，于是基于证据搁置。正在从私有 monorepo 提取为独立开源仓。
+教育游戏流媒体平台，我第一个上线的产品（2026 年 5–8 月）：TikTok 式信息流，任何人都能在浏览器里创作、发布、游玩教育游戏。游戏是内置引擎上的纯数据定义（GDF，经校验的 JSON），不可能黑屏；两个 studio 创作（积木生成器 + 可走动的 3D 房子，城市场景约 55–60 fps），SDK/MCP 供 agent 写入，学习信号与玩法解耦。我在里面写了 50 多个游戏，并改造 coding-in-games benchmark 测试数据复用；数据这条路技术可行但商业不闭环，于是基于证据搁置。已作为独立仓开源（代码正从私有 monorepo 提取中）。
 
 ### [COMP3314-Group-Project](https://github.com/Beckettsapere824/COMP3314-Group-Project) · 公开
 
